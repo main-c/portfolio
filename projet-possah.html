@@ -129,7 +129,7 @@
   <nav class="wrap main-nav desktop-only">
     <a href="index.html">Home</a>
     <a href="apropos.html">About</a>
-    <a href="experience.html">Experience</a>
+    <a href="experience.html">Experiences</a>
     <a href="projets.html" class="active">Work</a>
     <a href="blog.html">Blog</a>
     <a href="lifestyle.html">Lifestyle</a>
@@ -140,7 +140,7 @@
   <nav class="overlay-nav">
     <a href="index.html">Home</a>
     <a href="apropos.html">About</a>
-    <a href="experience.html">Experience</a>
+    <a href="experience.html">Experiences</a>
     <a href="projets.html" class="active">Work</a>
     <a href="blog.html">Blog</a>
     <a href="lifestyle.html">Lifestyle</a>
@@ -169,10 +169,10 @@
       <div>
         <h1>Possah</h1>
         <p class="lede">The most convenient way to send money to Cameroon.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://possah.com/fr/" target="_blank" rel="noopener">Visit website<span class="btn-icon"><svg viewBox="0 0 32 32" width="14" height="14" fill="currentColor"><path d="M7.483 22.524 9.37 24.41l11.314-11.313v10.37h2.677V8.533H8.426v2.677h10.37L7.483 22.524Z"/></svg></span></a>
-          <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.possah.possah" target="_blank" rel="noopener">Google Play<span class="btn-icon"><svg viewBox="0 0 32 32" width="14" height="14" fill="currentColor"><path d="M7.483 22.524 9.37 24.41l11.314-11.313v10.37h2.677V8.533H8.426v2.677h10.37L7.483 22.524Z"/></svg></span></a>
-        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://possah.com/fr/" target="_blank" rel="noopener">Visit website<span class="btn-icon"><svg viewBox="0 0 32 32" width="14" height="14" fill="currentColor"><path d="M7.483 22.524 9.37 24.41l11.314-11.313v10.37h2.677V8.533H8.426v2.677h10.37L7.483 22.524Z"/></svg></span></a>
+        <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.possah.possah" target="_blank" rel="noopener">Google Play<span class="btn-icon"><svg viewBox="0 0 32 32" width="14" height="14" fill="currentColor"><path d="M7.483 22.524 9.37 24.41l11.314-11.313v10.37h2.677V8.533H8.426v2.677h10.37L7.483 22.524Z"/></svg></span></a>
       </div>
     </div>
     <dl class="project-facts">
@@ -192,6 +192,10 @@
       <h3>What I did</h3>
       <ul>
         <li>Built the mobile app end to end in Flutter, from the first screens to the Play Store release.</li>
+        <li>Set up the Flutter architecture with Bloc, defining events, states, and a clear separation between UI, business logic, and API layers.</li>
+        <li>Built the send-money and withdrawal flows: amount and recipient entry, exchange rate display, confirmation, and transaction status.</li>
+        <li>Built the account status screens connected to the back-end and authentication.</li>
+        <li>Handled loading, error, failed-transaction, and network failure states.</li>
       </ul>
     </div>
     <div class="project-block">
@@ -204,8 +208,17 @@
         <li style="--brand:#0375d3"><svg width="16" height="16" aria-hidden="true"><use href="#si-flutter"></use></svg>Flutter</li>
         <li style="--brand:#0181d5"><svg width="16" height="16" aria-hidden="true"><use href="#si-dart"></use></svg>Dart</li>
         <li>Android</li>
+        <li>Bloc</li>
       </ul>
     </div>
+  </section>
+
+  <section class="wrap section shots" aria-label="Possah screenshots">
+    <ul class="shots-fan">
+      <li><figure><img src="assets/projects/possah/home.jpg" alt="Possah home screen with available balance, top-up and send buttons, and transfer history with status badges" width="682" height="1440" loading="lazy"><figcaption><strong>Home</strong>Balance, top-up and transfer history at a glance.</figcaption></figure></li>
+      <li><figure><img src="assets/projects/possah/send.jpg" alt="Possah send-money screen converting CAD to XAF with the daily rate, fees and amount received" width="682" height="1440" loading="lazy"><figcaption><strong>Send</strong>Live exchange rate, fees and the amount received.</figcaption></figure></li>
+      <li><figure><img src="assets/projects/possah/success.jpg" alt="Possah transfer confirmation screen with a success message and a back-to-home button" width="474" height="1001" loading="lazy"><figcaption><strong>Confirmation</strong>A clear success state once the transfer is sent.</figcaption></figure></li>
+    </ul>
   </section>
 
 </main>
@@ -216,7 +229,7 @@
       <h4>Pages</h4>
       <a href="index.html">Home</a>
       <a href="apropos.html">About</a>
-      <a href="experience.html">Experience</a>
+      <a href="experience.html">Experiences</a>
       <a href="projets.html">Work</a>
       <a href="blog.html">Blog</a>
       <a href="lifestyle.html">Lifestyle</a>

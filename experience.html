@@ -68,9 +68,11 @@
         "@type": "EmployeeRole",
         "roleName": "Software Developer",
         "startDate": "2026-03",
+        "endDate": "2026-10",
         "worksFor": {
           "@type": "Organization",
-          "name": "FANELIT SARL"
+          "name": "FANELIT DIGITAL SOLUTIONS",
+          "url": "https://fanelit.cm/"
         }
       },
       {
@@ -254,7 +256,7 @@
   <nav class="wrap main-nav desktop-only">
     <a href="index.html">Home</a>
     <a href="apropos.html">About</a>
-    <a href="experience.html" class="active">Experience</a>
+    <a href="experience.html" class="active">Experiences</a>
     <a href="projets.html">Work</a>
     <a href="blog.html">Blog</a>
     <a href="lifestyle.html">Lifestyle</a>
@@ -265,7 +267,7 @@
   <nav class="overlay-nav">
     <a href="index.html">Home</a>
     <a href="apropos.html">About</a>
-    <a href="experience.html" class="active">Experience</a>
+    <a href="experience.html" class="active">Experiences</a>
     <a href="projets.html">Work</a>
     <a href="blog.html">Blog</a>
     <a href="lifestyle.html">Lifestyle</a>
@@ -298,17 +300,25 @@
       <span class="exp-logo" aria-hidden="true">FA<img src="assets/logos/fanelit.png" alt="" onerror="this.remove()"></span>
       <div class="exp-body">
         <h3>Software Developer</h3>
-        <span class="exp-meta">FANELIT SARL · Yaoundé, Cameroon</span>
+        <span class="exp-meta"><a class="co-link" href="https://fanelit.cm/" target="_blank" rel="noopener">FANELIT DIGITAL SOLUTIONS</a> · Yaoundé, Cameroon</span>
       </div>
-      <span class="list-date">Mar 2026 – Present</span>
+      <span class="list-date">Mar 2026 – Oct 2026</span>
     </div>
-    <p class="exp-line">Backend APIs, scraping pipelines and Kubernetes deployments for client web products.</p>
+    <p class="exp-line">Software developer on the development team at <a class="co-link" href="https://fanelit.cm/" target="_blank" rel="noopener">FANELIT DIGITAL SOLUTIONS</a>, a digital solutions company. Responsible for the analysis, design, development and evolution of the web and mobile applications delivered to its clients, from requirements to production.</p>
     <ul class="exp-points">
-      <li>Develop and maintain backend APIs using FastAPI and Python, integrating React.js and WordPress front ends.</li>
-      <li>Manage PostgreSQL databases, including schema design and updates.</li>
-      <li>Build Python web-scraping pipelines with Scrapy and Playwright to automate data collection.</li>
-      <li>Deploy applications and maintain CI/CD pipelines on Kubernetes clusters using GitLab CI/CD and Docker.</li>
-      <li>Perform beta testing of existing features to ensure release quality.</li>
+      <li>Met regularly with clients to gather requirements and feedback, adapted features accordingly, and supported end users after deployment.</li>
+      <li>Managed PostgreSQL databases, including schema design and updates.</li>
+      <li>Designed and built application user interfaces (UI/UX) and front-end features with React.js.</li>
+      <li>Built Kanbati, a construction management platform, from the ground up with Claude Code: specified each feature, directed the agent, and reviewed and tested every result before release.</li>
+      <li>Developed and maintained backend APIs using FastAPI and Python, integrating React.js and WordPress front ends.</li>
+      <li>Built Python web-scraping pipelines with Scrapy and Playwright to automate data collection.</li>
+      <li>Built and maintained client websites with WordPress and Elementor, including product and payment systems, hosting setup, and business email accounts.</li>
+      <li>Deployed applications and maintained CI/CD pipelines on Kubernetes clusters using GitLab CI/CD and Docker.</li>
+      <li>Built automated interface checks with Playwright to validate application behavior.</li>
+      <li>Performed beta testing of existing features to ensure release quality.</li>
+      <li>Alpha-tested the Tayahr ride-hailing app end to end on real Android devices in French, English, and Arabic, including weak network connections; reported each bug with steps to reproduce and retested fixes before each release.</li>
+      <li>Investigated and resolved application issues through debugging, testing, and root-cause analysis.</li>
+      <li>Wrote client-facing and technical documentation, including a user guide built with Docusaurus.</li>
     </ul>
     <ul class="chips">
       <li style="--brand:#3776ab"><svg width="16" height="16" aria-hidden="true"><use href="#si-python"></use></svg>Python</li>
@@ -321,6 +331,9 @@
       <li style="--brand:#2496ed"><svg width="16" height="16" aria-hidden="true"><use href="#si-docker"></use></svg>Docker</li>
       <li style="--brand:#326ce5"><svg width="16" height="16" aria-hidden="true"><use href="#si-kubernetes"></use></svg>Kubernetes</li>
       <li style="--brand:#fc6d26"><svg width="16" height="16" aria-hidden="true"><use href="#si-gitlab"></use></svg>GitLab CI/CD</li>
+      <li style="--brand:#d97757"><svg width="16" height="16" aria-hidden="true"><use href="#si-claude"></use></svg>Claude Code</li>
+      <li>Docusaurus</li>
+      <li>Elementor</li>
     </ul>
   </section>
   <section class="wrap section exp-detail" id="ibaas-labs">
@@ -328,16 +341,22 @@
       <span class="exp-logo" aria-hidden="true">IB<img src="assets/logos/ibaas-labs.png" alt="" onerror="this.remove()"></span>
       <div class="exp-body">
         <h3>Python Developer</h3>
-        <span class="exp-meta">IBaaS Labs SASU · Remote</span>
+        <span class="exp-meta">IBaaS Labs SASU · Riyadh, Saudi Arabia (Remote)</span>
       </div>
       <span class="list-date">Feb 2024 – Jul 2025</span>
     </div>
-    <p class="exp-line">Network monitoring and ML-based root-cause analysis for distributed services.</p>
+    <p class="exp-line">Python developer at IBaaS Labs SASU, working remotely. Responsible for the design and development of monitoring and root-cause analysis tools for network infrastructure and distributed services, from real-time metric collection to automated diagnosis.</p>
     <ul class="exp-points">
       <li>Designed a network-monitoring system automating real-time collection of RAM, CPU, and interface metrics using Logstash and Elasticsearch.</li>
+      <li>Built a performance monitoring dashboard on Elasticsearch data, tracking KPIs such as CPU and memory utilization, response times, P97 and P99 latency, successful and failed transactions, and failure rates.</li>
       <li>Built a Nautobot plugin to configure monitored devices and auto-generate the corresponding Logstash scripts.</li>
-      <li>Implemented a machine-learning-based root-cause analysis system (DoWhy) to pinpoint failure sources in distributed services, reducing diagnosis time from weeks to minutes.</li>
+      <li>Implemented a machine-learning-based root-cause analysis system (DoWhy) to pinpoint failure sources in distributed services and integrated it into a FastAPI application, reducing diagnosis time from weeks to minutes.</li>
+      <li>Correlated resource utilization, transaction failures, and performance metrics to support data-driven root-cause analysis.</li>
+      <li>Ran analysis workflows with Claude Code: described problems through Markdown files and diagrams, selected the minimal context, analyzed results, and chose the best solution.</li>
       <li>Wrote Python scripts to automate operational tasks and analyze execution traces.</li>
+      <li>Tested REST APIs extensively to validate endpoints, responses, and data before release.</li>
+      <li>Logged, tracked, and followed up on bugs in Jira until they were resolved.</li>
+      <li>Wrote client-facing and technical documentation.</li>
     </ul>
     <ul class="chips">
       <li style="--brand:#3776ab"><svg width="16" height="16" aria-hidden="true"><use href="#si-python"></use></svg>Python</li>
@@ -346,6 +365,9 @@
       <li style="--brand:#00a1d6"><svg width="16" height="16" aria-hidden="true"><use href="#si-kibana"></use></svg>Kibana</li>
       <li>Nautobot</li>
       <li>DoWhy</li>
+      <li style="--brand:#00d6c2"><svg width="16" height="16" aria-hidden="true"><use href="#si-fastapi"></use></svg>FastAPI</li>
+      <li>Jira</li>
+      <li style="--brand:#d97757"><svg width="16" height="16" aria-hidden="true"><use href="#si-claude"></use></svg>Claude Code</li>
     </ul>
   </section>
   <section class="wrap section exp-detail" id="surfyn-immo">
@@ -353,15 +375,17 @@
       <span class="exp-logo" aria-hidden="true">SI<img src="assets/logos/surfyn-immo.png" alt="" onerror="this.remove()"></span>
       <div class="exp-body">
         <h3>Backend &amp; Mobile Developer</h3>
-        <span class="exp-meta">Surfyn Immo · Remote</span>
+        <span class="exp-meta">Surfyn Immo · Paris, France (Remote)</span>
       </div>
       <span class="list-date">Apr 2024 – Jan 2025</span>
     </div>
-    <p class="exp-line">Real-estate mobile apps, listing scrapers and AWS-hosted search APIs.</p>
+    <p class="exp-line">Backend and mobile developer at Surfyn Immo, a French real-estate startup, working remotely part-time. Responsible for the design and development of the backend services, data pipelines and mobile apps behind its real-estate platforms, from listing collection to the apps in users' hands.</p>
     <ul class="exp-points">
-      <li>Built and published multiple Flutter/Dart apps (Surfyn, Katika Exchange) on the Play Store, reaching 1,000+ downloads.</li>
-      <li>Designed and maintained roughly 50 Python/Scrapy scrapers to automate indexing of real-estate listings.</li>
       <li>Developed backend architecture and AWS-hosted APIs for real-estate property management and search.</li>
+      <li>Designed and maintained roughly 50 Python/Scrapy scrapers to automate indexing of real-estate listings.</li>
+      <li>Exported the scraped listings as JSON and wrote C++ loaders that ingested this data at high speed into a Neo4j graph database.</li>
+      <li>Designed, built, tested, and released the Mon Chasseur Immo customer app with Flutter (5,000+ downloads): listing and detail screens, interactive map, search and filters, personalized alerts, appointment scheduling, chat with the property hunter, and document access.</li>
+      <li>Built and published multiple Flutter/Dart apps (Surfyn, Katika Exchange) on the Play Store, reaching 1,000+ downloads.</li>
       <li>Established comprehensive unit-test coverage to ensure production stability.</li>
     </ul>
     <ul class="chips">
@@ -371,6 +395,9 @@
       <li style="--brand:#60a839"><svg width="16" height="16" aria-hidden="true"><use href="#si-scrapy"></use></svg>Scrapy</li>
       <li>AWS</li>
       <li>Unit Testing</li>
+      <li>C++</li>
+      <li style="--brand:#4581c3"><svg width="16" height="16" aria-hidden="true"><use href="#si-neo4j"></use></svg>Neo4j</li>
+      <li>Google Play</li>
     </ul>
   </section>
   <section class="wrap section exp-detail" id="beacons-systems">
@@ -382,10 +409,11 @@
       </div>
       <span class="list-date">Aug 2023 – Jan 2024</span>
     </div>
-    <p class="exp-line">School administration ERP: student records, attendance and scheduling.</p>
+    <p class="exp-line">Backend developer at Beacon's Systems in Yaoundé. Responsible for the design and development of the backend of a school-management ERP platform, from the data model to tested REST APIs in production.</p>
     <ul class="exp-points">
-      <li>Built a Python ERP system for school administration, covering student records, attendance, and scheduling.</li>
       <li>Designed and optimized the database, and developed RESTful APIs with full unit-test coverage.</li>
+      <li>Built a Python ERP system for school administration, covering student records, attendance, and scheduling.</li>
+      <li>Managed database migrations and supported debugging, maintenance, and application reliability.</li>
     </ul>
     <ul class="chips">
       <li style="--brand:#3776ab"><svg width="16" height="16" aria-hidden="true"><use href="#si-python"></use></svg>Python</li>
@@ -473,6 +501,24 @@
         <li style="--brand:#d97757"><svg width="16" height="16" aria-hidden="true"><use href="#si-claude"></use></svg>Claude</li>
       </ul>
     </div>
+    <div class="skill-group">
+      <h4>Soft Skills</h4>
+      <ul class="chips chips-animated">
+        <li>Client communication</li>
+        <li>Requirements gathering</li>
+        <li>Mentoring</li>
+        <li>Code review</li>
+        <li>Team leadership</li>
+        <li>Event organization</li>
+        <li>Public speaking</li>
+        <li>Technical writing</li>
+        <li>Remote collaboration</li>
+        <li>Agile / Scrum</li>
+        <li>Problem solving</li>
+        <li>Attention to detail</li>
+        <li>Bilingual (French &amp; English)</li>
+      </ul>
+    </div>
   </section>
 
 </main>
@@ -483,7 +529,7 @@
       <h4>Pages</h4>
       <a href="index.html">Home</a>
       <a href="apropos.html">About</a>
-      <a href="experience.html">Experience</a>
+      <a href="experience.html">Experiences</a>
       <a href="projets.html">Work</a>
       <a href="blog.html">Blog</a>
       <a href="lifestyle.html">Lifestyle</a>

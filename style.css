@@ -6,6 +6,7 @@
   --surface: #f4f4f4;
   --accent: #f08a0c;
   --accent-text: #ffffff;
+  --link: #1a6fd6;
   --overlay-bg: rgba(255, 255, 255, 0.9);
 }
 
@@ -16,6 +17,7 @@
     --muted: #a0a0a8;
     --border: #2a2a32;
     --surface: #1e1e26;
+    --link: #6ea8fe;
     --overlay-bg: rgba(20, 20, 26, 0.92);
   }
 }
@@ -26,6 +28,7 @@
   --muted: #a0a0a8;
   --border: #2a2a32;
   --surface: #1e1e26;
+  --link: #6ea8fe;
   --overlay-bg: rgba(20, 20, 26, 0.92);
 }
 
@@ -55,6 +58,8 @@ body {
 }
 
 a { color: inherit; }
+.co-link { color: var(--link); text-decoration: none; }
+.co-link:hover { text-decoration: underline; }
 
 /* Header */
 .site-header { padding-top: 48px; }
@@ -260,7 +265,12 @@ a { color: inherit; }
 .project-head { display: flex; align-items: center; gap: 24px; margin-bottom: 32px; }
 .project-head h1 { margin: 0 !important; }
 .project-head .lede { margin: 6px 0 0; color: var(--muted); }
-.project-head .hero-actions { margin-top: 16px; flex-wrap: wrap; }
+.project-head > div:not(.hero-actions) { flex: 1; min-width: 0; }
+.project-head .hero-actions { margin: 0 0 0 auto; align-self: flex-start; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 700px) {
+  .project-head { flex-wrap: wrap; }
+  .project-head .hero-actions { margin: 0; width: 100%; justify-content: flex-start; }
+}
 .project-logo { width: 96px; flex-shrink: 0; font-size: 30px; border: 1px solid var(--border); }
 .project-facts {
   display: flex;
@@ -986,4 +996,74 @@ body.nav-open { overflow: hidden; }
   .about-text { margin-left: 0; }
   .talks-grid { columns: 1; }
   .quotes-grid { grid-template-columns: 1fr; }
+}
+/* Project screenshots fan (<ul class="shots-fan">, SeeDaily page).
+   Entrance: cards rise from a stack and fan out when scrolled into view
+   (script.js adds .will-animate, then .is-visible). Without JS they just show.
+   Desktop hover lifts one card and dims the others; mobile is a swipe carousel. */
+.shots-fan { list-style: none; margin: 0; padding: 24px 0 8px; display: flex; justify-content: center; align-items: flex-start; }
+.shots-fan li {
+  position: relative; flex: 0 0 auto; width: clamp(180px, 26vw, 250px); margin: 0 -22px;
+  transform: rotate(var(--r, 0deg)) translateY(var(--y, 0px));
+  transition: transform .5s cubic-bezier(.22, .8, .3, 1), filter .3s;
+}
+.shots-fan li:nth-child(1) { --r: -8deg; --y: 28px; z-index: 1; }
+.shots-fan li:nth-child(2) { z-index: 2; }
+.shots-fan li:nth-child(3) { --r: 8deg; --y: 28px; z-index: 1; }
+.shots-fan figure { margin: 0; }
+.shots-fan img { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: 0 18px 40px rgba(0, 0, 0, .28); }
+.shots-fan li:nth-child(2) img { animation: shot-float 6s ease-in-out 1.2s infinite; }
+.shots-fan figcaption { margin-top: 18px; padding: 0 42px; text-align: center; font-size: 14px; line-height: 1.4; color: var(--muted); transform: rotate(calc(var(--r, 0deg) * -1)); }
+.shots-fan figcaption strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 2px; }
+
+@keyframes shot-float { 50% { transform: translateY(-10px); } }
+@keyframes shot-in { from { opacity: 0; transform: translateY(80px) rotate(0deg) scale(.92); } }
+
+.shots-fan.will-animate:not(.is-visible) li { opacity: 0; }
+.shots-fan.is-visible li { animation: shot-in .9s cubic-bezier(.22, .8, .3, 1) backwards; animation-delay: calc(var(--i, 0) * 140ms); }
+
+@media (hover: hover) {
+  .shots-fan:hover li { filter: brightness(.8) saturate(.8); }
+  .shots-fan li:hover { transform: rotate(0deg) translateY(-18px) scale(1.06); z-index: 3; filter: none; }
+}
+
+@media (max-width: 700px) {
+  .shots-fan { justify-content: flex-start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 16px 4px 12px; }
+  .shots-fan li { width: 68%; margin: 0; transform: none; scroll-snap-align: center; }
+  .shots-fan figcaption { padding: 0; transform: none; }
+  .shots-fan img { box-shadow: 0 8px 20px rgba(0, 0, 0, .18); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shots-fan.is-visible li, .shots-fan li:nth-child(2) img { animation: none; }
+  .shots-fan li:hover { transform: rotate(var(--r, 0deg)) translateY(var(--y, 0px)); }
+}
+
+/* Website screenshot in a browser frame (<figure class="shots-browser">,
+   Kanbati + OIM Bridges pages). Entrance: the window tilts up into place like
+   a laptop lid when scrolled into view (same script.js trigger as .shots-fan). */
+.shots-browser { margin: 0; perspective: 1600px; }
+.shots-browser .browser {
+  border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: var(--surface);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .22); transform-origin: 50% 100%;
+  transition: transform .5s cubic-bezier(.22, .8, .3, 1), box-shadow .5s;
+}
+.browser-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+.browser-bar i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f57; }
+.browser-bar i:nth-child(2) { background: #febc2e; }
+.browser-bar i:nth-child(3) { background: #28c840; }
+.browser-url { margin-left: 12px; flex: 0 1 320px; padding: 4px 12px; border-radius: 6px; background: var(--bg); color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shots-browser img { display: block; width: 100%; height: auto; }
+.shots-browser figcaption { margin-top: 16px; text-align: center; font-size: 14px; color: var(--muted); }
+
+@keyframes browser-in { from { opacity: 0; transform: rotateX(22deg) translateY(60px) scale(.94); } }
+.shots-browser.will-animate:not(.is-visible) .browser { opacity: 0; }
+.shots-browser.is-visible .browser { animation: browser-in 1s cubic-bezier(.22, .8, .3, 1) backwards; }
+
+@media (hover: hover) {
+  .shots-browser .browser:hover { transform: translateY(-8px); box-shadow: 0 40px 70px rgba(0, 0, 0, .26); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shots-browser.is-visible .browser { animation: none; }
+  .shots-browser .browser:hover { transform: none; }
 }

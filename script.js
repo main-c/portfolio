@@ -371,3 +371,19 @@ if (skillLists.length) {
     });
   });
 }
+// Project screenshots fan: same scroll-in trigger as the skill chips.
+const shotFans = document.querySelectorAll(".shots-fan, .shots-browser");
+if (shotFans.length && "IntersectionObserver" in window) {
+  const shotIo = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      shotIo.unobserve(entry.target);
+    });
+  }, { threshold: 0.25 });
+  shotFans.forEach((fan) => {
+    [...fan.children].forEach((li, i) => li.style.setProperty("--i", i));
+    fan.classList.add("will-animate");
+    shotIo.observe(fan);
+  });
+}
